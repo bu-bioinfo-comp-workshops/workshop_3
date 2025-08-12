@@ -1,0 +1,5 @@
+# Python dependencies for Workshop 3
+pandas
+numpy
+matplotlib
+# Add any additional dependencies as needed for your analysis
